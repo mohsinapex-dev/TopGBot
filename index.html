@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Top G - Advanced Binary Options OTC Market Analysis with Smart Money Concepts and Fair Value Gap detection.">
+    <title>Top G | High Accuracy Binary Options Signals</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo">
+                <span class="logo-icon">▲</span>
+                <span class="logo-text">Top <span class="gold-text">G</span></span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#dashboard" class="nav-link">Signal Genrate   with  Price Action</a></li>
+                    <li><a href="#indicators" class="nav-link">Signal Genrate   with Indicator </a></li>
+                    <li><a href="#prediction" class="nav-link">Advanced Prediction</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== HERO / INTRODUCTION SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <span class="hero-badge">★ Introduction</span>
+                <h1 class="hero-title">High-Accuracy <span class="gold-text">OTC Price Action</span> Analysis Engine</h1>
+                <p class="hero-subtitle">Advanced Smart Money Concepts (SMC) & Fair Value Gap (FVG) detection built exclusively for Binary Options OTC Markets. Zero repaint signals, precision confluence scoring.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">SMC & FVG</span>
+                        <span class="stat-label">Detection</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">Zero</span>
+                        <span class="stat-label">Repaint Signals</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">OTC</span>
+                        <span class="stat-label">Specific Algorithm</span>
+                    </div>
+                </div>
+                <a href="#dashboard" class="btn btn-gold hero-cta">Launch Signal Generator</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MAIN DASHBOARD ===== -->
+    <section class="dashboard" id="dashboard">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Price Action <span class="gold-text">Analysis</span></h2>
+                <p class="section-subtitle">Configure your OTC market parameters and run the advanced Price Action confluence engine to generate signals.</p>
+            </div>
+
+            <div class="dashboard-grid">
+                <!-- Control Panel -->
+                <div class="control-panel">
+                    <div class="panel-title">
+                        <span class="panel-icon">⚙</span>
+                        <h3>Analysis Controls</h3>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="broker">OTC Broker</label>
+                        <select id="broker" class="form-select">
+                            <option value="quotex">Quotex OTC</option>
+                            <option value="tradowix">Tradowix OTC</option>
+                            <option value="iqoption">IQ Option OTC</option>
+                            <option value="pocketoption">Pocket Option OTC</option>
+                            <option value="olymptrade">Olymp Trade OTC</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="asset">OTC Asset Pair</label>
+                        <select id="asset" class="form-select">
+                            <option value="EUR/USD">EUR/USD OTC</option>
+                            <option value="GBP/USD">GBP/USD OTC</option>
+                            <option value="USD/JPY">USD/JPY OTC</option>
+                            <option value="AUD/CAD">AUD/CAD OTC</option>
+                            <option value="NZD/USD">NZD/USD OTC</option>
+                            <option value="GBP/JPY">GBP/JPY OTC</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timeframe">Timeframe</label>
+                        <select id="timeframe" class="form-select">
+                            <option value="5s">5 Seconds</option>
+                            <option value="15s">15 Seconds</option>
+                            <option value="30s">30 Seconds</option>
+                            <option value="1m">1 Minute</option>
+                            <option value="5m">5 Minutes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="expiry">Trade Duration / Expiry</label>
+                        <select id="expiry" class="form-select">
+                            <option value="1">1 Minute</option>
+                            <option value="2">2 Minutes</option>
+                            <option value="5">5 Minutes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="depth">Analysis Depth</label>
+                        <select id="depth" class="form-select">
+                            <option value="standard">Standard Scan - 15s</option>
+                            <option value="deep">Deep Scan - 30s</option>
+                        </select>
+                    </div>
+
+                    <button id="analyzeBtn" class="btn btn-gold btn-analyze">
+                        <span class="btn-text">ANALYZE OTC PRICE ACTION</span>
+                        <span class="btn-icon">▶</span>
+                    </button>
+                </div>
+
+                <!-- Signal Display -->
+                <div class="signal-display">
+                    <div class="panel-title">
+                        <span class="panel-icon">📊</span>
+                        <h3>Signal Output</h3>
+                    </div>
+
+                    <!-- Scanning Logs -->
+                    <div class="scan-logs" id="scanLogs">
+                        <div class="log-placeholder">
+                            <span class="log-icon">◉</span>
+                            <p>Awaiting analysis... Configure parameters and click ANALYZE.</p>
+                        </div>
+                    </div>
+
+                    <!-- Signal Result -->
+                    <div class="signal-result" id="signalResult">
+                        <!-- Dynamically populated -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EMA & FRACTAL INDICATOR SIGNALS ===== -->
+    <section class="indicators" id="indicators">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Indicator <span class="gold-text">Signal Generator</span></h2>
+                <p class="section-subtitle">Generate signals based on EMA crossovers and Williams Fractal confirmations for OTC markets.</p>
+            </div>
+
+            <div class="dashboard-grid">
+                <!-- Indicator Control Panel -->
+                <div class="control-panel">
+                    <div class="panel-title">
+                        <span class="panel-icon">📈</span>
+                        <h3>Indicator Controls</h3>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="indBroker">OTC Broker</label>
+                        <select id="indBroker" class="form-select">
+                            <option value="quotex">Quotex OTC</option>
+                            <option value="tradowix">Tradowix OTC</option>
+                            <option value="iqoption">IQ Option OTC</option>
+                            <option value="pocketoption">Pocket Option OTC</option>
+                            <option value="olymptrade">Olymp Trade OTC</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="indAsset">OTC Asset Pair</label>
+                        <select id="indAsset" class="form-select">
+                            <option value="EUR/USD">EUR/USD OTC</option>
+                            <option value="GBP/USD">GBP/USD OTC</option>
+                            <option value="USD/JPY">USD/JPY OTC</option>
+                            <option value="AUD/CAD">AUD/CAD OTC</option>
+                            <option value="NZD/USD">NZD/USD OTC</option>
+                            <option value="GBP/JPY">GBP/JPY OTC</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="emaFast">Fast EMA Period</label>
+                        <select id="emaFast" class="form-select">
+                            <option value="5">EMA 5</option>
+                            <option value="10" selected>EMA 10</option>
+                            <option value="20">EMA 20</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="emaSlow">Slow EMA Period</label>
+                        <select id="emaSlow" class="form-select">
+                            <option value="20">EMA 20</option>
+                            <option value="50" selected>EMA 50</option>
+                            <option value="100">EMA 100</option>
+                            <option value="200">EMA 200</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="indExpiry">Trade Duration / Expiry</label>
+                        <select id="indExpiry" class="form-select">
+                            <option value="1">1 Minute</option>
+                            <option value="2">2 Minutes</option>
+                            <option value="5">5 Minutes</option>
+                        </select>
+                    </div>
+
+                    <button id="indAnalyzeBtn" class="btn btn-gold btn-analyze">
+                        <span class="btn-text">GENERATE EMA & FRACTAL SIGNAL</span>
+                        <span class="btn-icon">▶</span>
+                    </button>
+                </div>
+
+                <!-- Indicator Signal Display -->
+                <div class="signal-display">
+                    <div class="panel-title">
+                        <span class="panel-icon">📊</span>
+                        <h3>Indicator Signal Output</h3>
+                    </div>
+
+                    <div class="scan-logs" id="indScanLogs">
+                        <div class="log-placeholder">
+                            <span class="log-icon">◉</span>
+                            <p>Awaiting indicator analysis... Configure EMA & Fractal parameters and click GENERATE.</p>
+                        </div>
+                    </div>
+
+                    <div class="signal-result" id="indSignalResult">
+                        <!-- Dynamically populated -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ADVANCED PREDICTION SECTION ===== -->
+    <section class="prediction" id="prediction">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Advanced <span class="gold-text">Prediction</span></h2>
+                <p class="section-subtitle">Real-time candle direction prediction using ALL indicators combined for maximum accuracy.</p>
+            </div>
+
+            <div class="dashboard-grid">
+                <!-- Prediction Control Panel -->
+                <div class="control-panel">
+                    <div class="panel-title">
+                        <span class="panel-icon">🎯</span>
+                        <h3>Prediction Controls</h3>
+                    </div>
+
+                    <!-- Live Clock -->
+                    <div class="live-clock-box">
+                        <span class="live-clock-label">LIVE TIME</span>
+                        <span class="live-clock" id="liveClock">--:--:--</span>
+                        <span class="live-date" id="liveDate">---</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="predBroker">OTC Broker</label>
+                        <select id="predBroker" class="form-select">
+                            <option value="quotex">Quotex OTC</option>
+                            <option value="tradowix">Tradowix OTC</option>
+                            <option value="iqoption">IQ Option OTC</option>
+                            <option value="pocketoption">Pocket Option OTC</option>
+                            <option value="olymptrade">Olymp Trade OTC</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="predAsset">OTC Asset Pair</label>
+                        <select id="predAsset" class="form-select">
+                            <option value="EUR/USD">EUR/USD OTC</option>
+                            <option value="GBP/USD">GBP/USD OTC</option>
+                            <option value="USD/JPY">USD/JPY OTC</option>
+                            <option value="AUD/CAD">AUD/CAD OTC</option>
+                            <option value="NZD/USD">NZD/USD OTC</option>
+                            <option value="GBP/JPY">GBP/JPY OTC</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="predTimeframe">Candle Timeframe</label>
+                        <select id="predTimeframe" class="form-select">
+                            <option value="5m">5 Minutes</option>
+                            <option value="15m">15 Minutes</option>
+                            <option value="30m">30 Minutes</option>
+                        </select>
+                    </div>
+
+                    <button id="predAnalyzeBtn" class="btn btn-gold btn-analyze">
+                        <span class="btn-text">GENERATE ADVANCED PREDICTION</span>
+                        <span class="btn-icon">▶</span>
+                    </button>
+                </div>
+
+                <!-- Prediction Signal Display -->
+                <div class="signal-display">
+                    <div class="panel-title">
+                        <span class="panel-icon">📊</span>
+                        <h3>Prediction Output</h3>
+                    </div>
+
+                    <div class="scan-logs" id="predScanLogs">
+                        <div class="log-placeholder">
+                            <span class="log-icon">◉</span>
+                            <p>Awaiting prediction... Configure parameters and click GENERATE ADVANCED PREDICTION.</p>
+                        </div>
+                    </div>
+
+                    <div class="signal-result" id="predSignalResult">
+                        <!-- Dynamically populated -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRICE ACTION GUIDE ===== -->
+    <section class="rules" id="rules">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Price Action <span class="gold-text">Rules</span></h2>
+                <p class="section-subtitle">How the Top G engine achieves high accuracy using institutional concepts.</p>
+            </div>
+
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <div class="rule-icon">💧</div>
+                    <h3>Liquidity Sweeps</h3>
+                    <p>The engine detects when price sweeps equal highs/lows to grab stop-losses before reversing. This institutional liquidity grab is a primary reversal trigger.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-icon">🧱</div>
+                    <h3>Order Blocks</h3>
+                    <p>Identifies the last opposing candle before a strong impulse move. These zones act as magnets where institutions place large pending orders, creating high-probability reversal zones.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-icon">🕳</div>
+                    <h3>Fair Value Gaps (FVG)</h3>
+                    <p>Detects imbalances created by aggressive institutional buying/selling. Price often returns to fill these gaps before continuing the trend, offering precise entry points.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-icon">🔄</div>
+                    <h3>Market Structure Shift</h3>
+                    <p>Confirms trend reversals through break of structure (BOS) and change of character (CHoCH), combined with candle wick rejections for maximum confluence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In <span class="gold-text">Touch</span></h2>
+                <p class="section-subtitle">Questions about the engine or need custom OTC analysis tools?</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">✉</div>
+                    <h3>Email</h3>
+                    <a href="mailto:mohsinofficial001@gmail.com" class="contact-link">mohsinofficial001@gmail.com</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>WhatsApp</h3>
+                    <a href="https://wa.me/923299172098" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-whatsapp">Chat on WhatsApp</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">👨‍💻</div>
+                    <h3>Developer</h3>
+                    <span class="contact-handle">@mohsinapex_dev</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-brand">Top G</p>
+                <p class="footer-copy">© 2026 Top G. All rights reserved.</p>
+                <p class="footer-disclaimer">
+                    <strong>Risk Disclaimer:</strong> Binary options trading involves substantial risk of loss and is not suitable for every investor. Past performance is not indicative of future results. The signals generated by this tool are for educational purposes only and do not constitute financial advice. Never trade with money you cannot afford to lose. Always conduct your own research before making any trading decisions.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== TOAST NOTIFICATION ===== -->
+    <div class="toast" id="toast">
+        <span class="toast-icon">🔒</span>
+        <span class="toast-text">Source Code Protected</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
